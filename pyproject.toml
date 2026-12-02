@@ -1,0 +1,13 @@
+[project]
+name = "gigachat-prompt-injection-demo"
+version = "0.1.0"
+description = "Демо prompt injection и защиты на GigaChat 3 Ultra через langchain-gigachat"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain-gigachat==0.5.1",
+    "python-dotenv>=1.0",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "ruff>=0.17.6",
+]
